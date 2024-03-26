@@ -21,6 +21,10 @@ While drawing _additional_ reactants is possible, e.g. for better illustration o
 
  >`Important` The reaction sketch is **not** meant for drawing the _reagents_ utilized in the reaction. Instead, add reagents directly to the protocol using the addition toolbar located at its bottom.  
  
+### Reaction Substructure Searches
+
+Contents will be provided soon ...
+
 
 ### Experiment Tree
 
