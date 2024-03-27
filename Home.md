@@ -21,9 +21,16 @@ While drawing _additional_ reactants is possible, e.g. for better illustration o
 
  >`Important` The reaction sketch is **not** meant for drawing the _reagents_ utilized in the reaction. Instead, add reagents directly to the protocol using the addition toolbar located at its bottom.  
  
+
 ### Find Reactions
 
-Contents will be provided soon ...
+_Phoenix ELN_ allows searching for reactions via reaction substructure searches. For illustration, assume you want to find all experiments in which an aldehyde is reduced to an alcohol. To do this, open the Search dialog from the main toolbar and enter the reaction substructure query shown below:
+
+<img src="https://github.com/abrechts/Phoenix-ELN/blob/master/GitHub_Assets/HelpDoc_Assets/RSS-QueryPart.jpg" alt="drawing" width=600/> 
+
+>A reaction substructure query describes the relevant parts of reactant and product which effectively change during the conversion, plus substituents in their nearest neighborhood relevant for restricting the query towards specific molecular environments (e.g. for distinguishing a primary, secondary or tertiary alcohol). Please note that in _Phoenix ELN_ there’s no need to explicitly assign reaction centers.
+
+<img src="https://github.com/abrechts/Phoenix-ELN/blob/master/GitHub_Assets/HelpDoc_Assets/RSS-ResultsPart.jpg" alt="drawing" width=600/> 
 
 
 ### Experiment Tree
