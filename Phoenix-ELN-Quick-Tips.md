@@ -1,8 +1,4 @@
 
-### Quick Tips
-
-***
-
 ### Reaction Sketch
 
 A _Phoenix ELN_ reaction sketch typically consists of _one_ reactant and one or several products - the leftmost product being the reference product for reaction yield calculation. Additional products are defined as side products. Please note that the reaction sketch is not meant for drawing _reagents_. When inserting a reference reactant or product into the experiment protocol, it already contains the molecular weight of its parent  sketch component.
