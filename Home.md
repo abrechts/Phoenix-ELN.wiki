@@ -8,4 +8,4 @@ This is a living document and may grow with the application in the future.
 ### ChemBytes Draw Help Docs
 _ChemBytes Draw_ is the chemical drawing component of _Phenix ELN_. It has its own help docs site (see link below), which is also accessible directly from Help button in its main toolbar.
 
-[ChemBytes Draw Help](https://chembytes.com/helpdocs/ChemBytesDraw-2/DrawBonds.html)
+[ChemBytes Draw Help](https://abrechts.github.io/ChemBytesDraw-Help.github.io/pages/DrawBonds.html)
